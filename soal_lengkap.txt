@@ -1,0 +1,238 @@
+================================================================================
+SOAL TUGAS TUTORIAL II - STTP4103
+================================================================================
+
+
+--- Soal 1 ---
+
+Fakultas
+:
+FST
+Kode MK & Nomor Modul
+Nomor KB
+Program Studi
+:
+Teknologi Pangan
+Kode MK & Nomor Modul
+Nomor KB
+Kode/Nama MK
+:
+STTP4103/ Mikrobiologi Dasar Pangan
+BIOL4223/ Modul 4
+KB 1
+Penulis Soal/Institusi
+:
+Anis Khairunnisa, M.Si. / Politeknik Kelautan dan Perikanan Jembrana
+BIOL4223/ Modul 4
+KB 1
+Penelaah Soal/Institusi
+:
+BIOL4223/ Modul 4
+KB 1
+Tahun Penulisan
+:
+2025
+BIOL4223/ Modul 4
+KB 1
+Butir Soal No.
+:
+1
+BIOL4223/ Modul 4
+KB 1
+Skor Maks.
+:
+25
+BIOL4223/ Modul 4
+KB 1
+
+
+--- Soal 2 ---
+
+Capaian Pembelajaran: 	
+Mahasiswa mampu menjelaskan struktur dan mekanisme replikasi virus serta pengaruhnya pada sel inang.
+Indikator	:	menjelaskan perbedaan, tahapan, dan dampak replikasi virus
+
+
+--- Soal 3 ---
+
+Jelaskan perbedaan antara siklus litik dan lisogenik dalam replikasi virus bakteriofage. Sertakan tahapan setiap siklus serta dampaknya pada sel inang!
+
+
+--- Soal 4 ---
+
+Fakultas
+:
+FST
+Kode MK & Nomor Modul
+Nomor KB
+Program Studi
+:
+Teknologi Pangan
+Kode MK & Nomor Modul
+Nomor KB
+Kode/Nama MK
+:
+STTP4103/ Mikrobiologi Dasar Pangan
+BIOL4223/ Modul 5
+KB 2
+Penulis Soal/Institusi
+:
+Anis Khairunnisa, M.Si. / Politeknik Kelautan dan Perikanan Jembrana
+BIOL4223/ Modul 5
+KB 2
+Penelaah Soal/Institusi
+:
+BIOL4223/ Modul 5
+KB 2
+Tahun Penulisan
+:
+2025
+BIOL4223/ Modul 5
+KB 2
+Butir Soal No.
+:
+2
+BIOL4223/ Modul 5
+KB 2
+Skor Maks.
+:
+25
+BIOL4223/ Modul 5
+KB 2
+
+
+--- Soal 5 ---
+
+Capaian Pembelajaran: 	
+Mahasiswa mampu menjelaskan struktur, klasifikasi, dan mekanisme kerja enzim serta kaitannya dalam metabolisme mikroba pangan.
+Indikator	:	
+menjelaskan peran enzim dalam respirasi dan fermentasi serta membandingkan hasil energi
+
+
+--- Soal 6 ---
+
+Jelaskan bagaimana enzim sebagai biokatalis mempengaruhi proses metabolisme mikroba, khususnya dalam respirasi aerob dan fermentasi! Sertakan perbedaan hasil energi dari kedua jalur tersebut.
+
+
+--- Soal 7 ---
+
+Fakultas
+:
+FST
+Kode MK & Nomor Modul
+Nomor KB
+Program Studi
+:
+Teknologi Pangan
+Kode MK & Nomor Modul
+Nomor KB
+Kode/Nama MK
+:
+STTP4103/ Mikrobiologi Dasar Pangan
+BIOL4223/ Modul 4
+KB 3
+Penulis Soal/Institusi
+:
+Anis Khairunnisa, M.Si. / Politeknik Kelautan dan Perikanan Jembrana
+BIOL4223/ Modul 4
+KB 3
+Penelaah Soal/Institusi
+:
+BIOL4223/ Modul 4
+KB 3
+Tahun Penulisan
+:
+2025
+BIOL4223/ Modul 4
+KB 3
+Butir Soal No.
+:
+3
+BIOL4223/ Modul 4
+KB 3
+Skor Maks.
+:
+25
+BIOL4223/ Modul 4
+KB 3
+
+
+--- Soal 8 ---
+
+Capaian Pembelajaran: 	
+Mahasiswa mampu mengkaji peranan virus dan aktivitas enzimatik dalam konteks pengolahan pangan dan keamanan hayati.
+Indikator	:	
+menjelaskan struktur virus dan keterkaitannya dengan mekanisme infeksi
+
+
+--- Soal 9 ---
+
+Jelaskan struktur dan komponen virus serta hubungannya dengan kemampuan virus menginfeksi sel inang! Gunakan contoh dari virus hewan atau tumbuhan.
+
+
+--- Soal 10 ---
+
+Fakultas
+:
+FST
+Kode MK & Nomor Modul
+Nomor KB
+Program Studi
+:
+Teknologi Pangan
+Kode MK & Nomor Modul
+Nomor KB
+Kode/Nama MK
+:
+STTP4103/ Mikrobiologi Dasar Pangan
+BIOL4223/ Modul 5
+KB 2
+Penulis Soal/Institusi
+:
+Anis Khairunnisa, M.Si. / Politeknik Kelautan dan Perikanan Jembrana
+BIOL4223/ Modul 5
+KB 2
+Penelaah Soal/Institusi
+:
+BIOL4223/ Modul 5
+KB 2
+Tahun Penulisan
+:
+2025
+BIOL4223/ Modul 5
+KB 2
+Butir Soal No.
+:
+4
+BIOL4223/ Modul 5
+KB 2
+Skor Maks.
+:
+25
+BIOL4223/ Modul 5
+KB 2
+
+
+--- Soal 11 ---
+
+Capaian Pembelajaran: 	
+Mahasiswa mampu menghubungkan konsep bioenergetika mikroba dengan proses fermentasi pangan serta menjelaskan dampaknya terhadap mutu dan karakteristik produk.
+Indikator	:	
+menjelaskan jalur metabolisme mikroorganisme dan menganalisis keterkaitannya dengan proses fermentasi pangan serta dampaknya terhadap mutu produk secara sistematis dan ilmiah
+
+
+--- Soal 12 ---
+
+Jelaskan keterkaitan antara jalur metabolisme mikroorganisme (respirasi aerob atau anerob atau fermentasi) dengan proses fermentasi pangan seperti pembuatan yoghurt dan tempe!
+
+
+--- Paragraf Tambahan ---
+
+LEMBAR SOAL TUGAS TUTORIAL II
+Waktu	:	30 menit
+LEMBAR SOAL TUGAS TUTORIAL II
+Waktu	:	30 menit
+LEMBAR SOAL TUGAS TUTORIAL II
+Waktu	:	30 menit
+LEMBAR SOAL TUGAS TUTORIAL II
+Waktu	:	30 menit
